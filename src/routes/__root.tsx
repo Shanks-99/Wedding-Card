@@ -90,6 +90,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "A cordial invitation to the barat of Lt. Umar & Dr. Zunaira.",
       },
       { property: "og:type", content: "website" },
+      {
+        property: "og:image",
+        content: "https://wedding-card-two-omega.vercel.app/preview.jpg",
+      },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      {
+        property: "og:url",
+        content: "https://wedding-card-two-omega.vercel.app/",
+      },
+      {
+        name: "twitter:image",
+        content: "https://wedding-card-two-omega.vercel.app/preview.jpg",
+      },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
