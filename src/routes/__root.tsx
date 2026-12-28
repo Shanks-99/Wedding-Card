@@ -78,16 +78,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lt. Umer & Dr. Zunaira — Wedding Invitation" },
+      { title: "Lt. Umar & Dr. Zunaira — Barat Invitation" },
       {
         name: "description",
-        content: "A cordial invitation to the wedding ceremony of Lt. Umer & Dr. Zunaira.",
+        content: "A cordial invitation to the barat of Lt. Umar & Dr. Zunaira.",
       },
-      { name: "author", content: "The Rana Family" },
-      { property: "og:title", content: "Lt. Umer & Dr. Zunaira — Wedding Invitation" },
+      { name: "author", content: "The Samar Family" },
+      { property: "og:title", content: "Lt. Umar & Dr. Zunaira — Barat Invitation" },
       {
         property: "og:description",
-        content: "A cordial invitation to the wedding ceremony of Lt. Umer & Dr. Zunaira.",
+        content: "A cordial invitation to the barat of Lt. Umar & Dr. Zunaira.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
