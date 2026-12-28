@@ -491,3 +491,49 @@
   animation: heartbeat 2.4s ease-in-out infinite;
   transform-origin: center;
 }
+
+/* ---------- Cover gate: nothing of the card shows until all of the cover has loaded ---------- */
+
+.cover-gate .card-3d-perspective {
+  transition: opacity 0.35s ease;
+}
+
+.cover-waiting .card-3d-perspective {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cover-waiting::after {
+  content: "";
+  position: fixed;
+  z-index: 51;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border-radius: 50%;
+  border: 2px solid color-mix(in oklab, var(--gold) 25%, transparent);
+  border-top-color: var(--gold);
+  opacity: 0;
+  animation:
+    cover-wait-turn 0.9s linear infinite,
+    cover-wait-show 0.3s ease 0.35s forwards;
+}
+
+@keyframes cover-wait-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cover-wait-show {
+  to {
+    opacity: 1;
+  }
+}
+
+/* The panel behind the doors is no longer used: the doors open onto the barat drive. */
+.card-interior-content {
+  visibility: hidden;
+}
